@@ -1,0 +1,25 @@
+# Dependencies & Build Artifacts
+node_modules/
+.next/
+out/
+dist/
+build/
+.data/
+.gradle/
+.kotlin/
+*.tsbuildinfo
+
+# Secrets & Keystores
+.env
+.env.local
+.env.*.local
+*.jks
+*.keystore
+local.properties
+launcher/app.ico
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
