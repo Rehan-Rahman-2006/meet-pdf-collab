@@ -21,6 +21,7 @@ jobs:
           cache-dependency-path: meet-pdf-app/package-lock.json
       - run: npm ci
       - run: npm test
+      - run: npx next typegen
       - run: npx tsc --noEmit
       - run: npm run build
 
